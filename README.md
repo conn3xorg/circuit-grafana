@@ -112,7 +112,7 @@ On each host, in order:
 | `ssh_known_hosts_file` | string | `null` | known_hosts file to check host keys against. When null, `~/.ssh/known_hosts`. Not used for a host object with `host_key`. |
 | `ssh_become` | bool | `false` | Run commands as root through sudo. Set it when `ssh_user` isn't root. |
 | `admin_password` | string | Required | Password for Grafana's `admin` user. Ephemeral and sensitive: pass it with `-var` or `TF_VAR_`. At least 8 characters, with no quotes, backslashes or spaces. Changing it resets the password in Grafana. |
-| `grafana_version` | string | `"13.3.2"` | Grafana OSS release to install. Raising it upgrades in place. |
+| `grafana_version` | string | `"13.3.3"` | Grafana OSS release to install. Raising it upgrades in place. |
 | `http_addr` | string | `"127.0.0.1"` | IP address Grafana listens on. `"0.0.0.0"` listens on every address. |
 | `http_port` | number | `3000` | Port Grafana listens on. |
 | `domain` | string | `null` | `[server]` `domain`. When null, Grafana's default, `localhost`. |
